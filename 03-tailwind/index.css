@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 12px;
+    --transition: 200ms cubic-bezier(.4,0,.2,1);
+  }
+}

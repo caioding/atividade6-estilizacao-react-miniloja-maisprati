@@ -1,0 +1,72 @@
+.solid {
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: var(--radius);
+  padding: 0.6em 1.2em;
+  border: 2px solid var(--color-primary);
+  background: var(--color-primary);
+  color: #fff;
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition), border var(--transition), box-shadow var(--transition), opacity var(--transition);
+  outline: none;
+  min-width: 120px;
+  min-height: 2.5em;
+  box-shadow: none;
+}
+.solid:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+.solid:disabled, .solid[aria-busy='true'] {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+.outline {
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: var(--radius);
+  padding: 0.6em 1.2em;
+  border: 2px solid var(--color-primary);
+  background: none;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition), border var(--transition), box-shadow var(--transition), opacity var(--transition);
+  outline: none;
+  min-width: 120px;
+  min-height: 2.5em;
+  box-shadow: none;
+}
+.outline:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+.outline:disabled, .outline[aria-busy='true'] {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+.ghost {
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: var(--radius);
+  padding: 0.6em 1.2em;
+  border: 2px solid transparent;
+  background: none;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition), border var(--transition), box-shadow var(--transition), opacity var(--transition);
+  outline: none;
+  min-width: 120px;
+  min-height: 2.5em;
+  box-shadow: none;
+}
+.ghost:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+.ghost:disabled, .ghost[aria-busy='true'] {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}

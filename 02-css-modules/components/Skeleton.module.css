@@ -1,0 +1,57 @@
+.skeletonCard {
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--color-shadow);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  min-width: 0;
+  animation: skeleton-fade 1.2s infinite alternate;
+}
+.skeletonImg {
+  background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%);
+  background-size: 200% 100%;
+  border-radius: 6px;
+  animation: skeleton-shimmer 1.2s infinite linear;
+  width: 100%;
+  aspect-ratio: 1/1;
+  height: auto;
+  min-height: 180px;
+}
+.skeletonTitle {
+  background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%);
+  background-size: 200% 100%;
+  border-radius: 6px;
+  animation: skeleton-shimmer 1.2s infinite linear;
+  width: 80%;
+  height: 1.2em;
+  margin: 0.5em 0;
+}
+.skeletonPrice {
+  background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%);
+  background-size: 200% 100%;
+  border-radius: 6px;
+  animation: skeleton-shimmer 1.2s infinite linear;
+  width: 40%;
+  height: 1em;
+  margin: 0.5em 0;
+}
+.skeletonBtn {
+  background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%);
+  background-size: 200% 100%;
+  border-radius: 6px;
+  animation: skeleton-shimmer 1.2s infinite linear;
+  width: 60%;
+  height: 2.5em;
+  margin: 0.5em 0;
+}
+@keyframes skeleton-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+@keyframes skeleton-fade {
+  0% { opacity: 0.85; }
+  100% { opacity: 1; }
+}
